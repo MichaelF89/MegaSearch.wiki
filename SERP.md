@@ -1,1 +1,1 @@
-Welcome to the MegaSearch wiki!
+The SERP (Search Engine Result Page) is a simple page showing a list documents returned by our algorithm to best match the input query. 
