@@ -1,2 +1,3 @@
 Search as we know it from Google. Give a result page (SERP), with links to the documents and some description of each hit.
 ----------------------------------------------------------------------------------------------------------------------------
+In onze SERP (Search Engine Result Page) geven wij de gerangschikte resultaten van de query weer. Daarnaast tonen we ook een tijdlijn van de resultaten en een wordcloud van elk document. Hiermee hopen we het voor de gebruiker zo makkelijk mogelijk te maken om het gewenste document uit de SERP te vinden.
