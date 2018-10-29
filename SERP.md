@@ -1,1 +1,2 @@
-The SERP (Search Engine Result Page) is a simple page showing a list documents returned by our algorithm to best match the input query. 
+Search as we know it from Google. Give a result page (SERP), with links to the documents and some description of each hit.
+----------------------------------------------------------------------------------------------------------------------------
