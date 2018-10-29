@@ -1,2 +1,3 @@
 Advanced search. Let a user be able to search in several fields, also in several fields simulteanously. Queries like "return articles with a title about XXX and which are about YYY in the period ZZZ" should be possible.
 ----------------------------------------------------------------------------------------------------------------------------
+Hoewel we geen tijd hadden een text scraper te implementeren (zodat de gebruiker dit soort queries in hun geheel in het zoekvak zou kunnen intypen) hebben we deze functionaliteit wel in de vorm van aparte invoervakjes werkend kunnen krijgen.
